@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260923-05-29a7a27","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YACgEZulLoA,0","Arial Narrow":"YAGyDvJ_4Ts,0","Arial Rounded MT Bold":"YAFcfoaHu-s,0","Arial":"YAGyDvJ_4Ts,0","Avenir Next":"YAFcfmNq6UY,0","Baloo 2":"YADK30bC6HQ,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Broken Glyph":"YADZ-exUkv0,0","Canva Sans":"YAFdJjTk5UU,1","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAFcfvtOAUY,1","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAFdJpU7Kkk,0","Georgia":"YAGzXkO0pEM,0","Ghost Mono":"YAHQutsX00Q,0","Hanken Grotesk":"YAFcfhwp99E,0","Helvetica Neue":"YAFcf6CtJfI,0","Helvetica":"YAFcf6CtJfI,0","IBM Plex Mono":"YAFdJkmvhGI,0","Impact":"YAFcfnjI7Vk,0","Instrument Serif":"YAHFeOnZNEk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YADK3zbC6RM,0","JetBrains Mono":"YAFdJksXcAk,0","Josefin Sans":"YAFdJjvw9Ps,0","Lato":"YAFdJuFCnaw,0","Libre Baskerville":"YACgEUFdPdA,0","Lobster":"YAD8SnSjSFI,0","Lora":"YACgEXvxf8Q,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YAFdtQi73Xs,0","Nunito":"YAFdJoNRMmU,1","Oleo Script":"YACgEQQ14jI,0","Oswald":"YACgEQY10lw,0","Pacifico":"YADLjORQ1u4,0","Phantom Sans":"YAFdJvgJ5TU,0","Playfair Display":"YAFdJhem5V8,1","Plus Jakarta Sans":"YAGvf3_u0_Q,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YAFdJpYtCxE,1","Raleway":"YAFdJhmxbVQ,1","Roboto Slab":"YAFdJswIKAg,0","Rockwell":"YAFcfyVZnN0,0","Rye":"YACgEdQP21k,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Source Serif 4":"YACgEfdj394,0","Space Grotesk":"YADZ-dYEmhg,0","Space Mono":"YADW1-vpsoc,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","UV Display":"YAEdVfSSpYo,0","UV Sans":"YAFdJvgJ5TU,0","Ubuntu":"YACgERDU--Q,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YAD1aFjegN8,0","ui-sans-serif":"YACkoD1yZN0,0"}}');</script><script src="/_sdk/83d6dfdadcd4750a.telemetry_sdk.js" integrity="sha512-XS4Dvzp6vbagZS9vFErihvr8aO3S0tH78KWUefn06fmL4WYqryBtZj/IOLITYj7dFA4gPVvPg1W/JB1DK3uLNQ=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S3 Study Skills Toolkit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #17324d;
+      --paper: #f6f1e8;
+      --coral: #e85d4a;
+      --mustard: #f1bb3f;
+      --teal: #2c837b;
+      --line: #d8cdbd;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      width: 100%;
+      font-family: "Work Sans", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    .page-shell {
+      width: 100%;
+      min-height: calc(100 * min(var(--vh, 1vh), 1vh));
+      overflow-x: hidden;
+      background-image:
+        linear-gradient(rgba(23, 50, 77, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 50, 77, .045) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    .display-font { font-family: "Fraunces", serif; }
+    .marker-line {
+      display: inline-block;
+      position: relative;
+    }
+    .marker-line::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      left: -3px;
+      right: -3px;
+      bottom: 3px;
+      height: .52em;
+      background: var(--mustard);
+      transform: rotate(-1.5deg);
+    }
+
+    .paper-card {
+      border: 2px solid var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .choice-label {
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .choice-label:hover { transform: translateX(4px); }
+    .choice-label:has(input:checked) {
+      background: #fff8d7;
+      border-color: var(--coral);
+    }
+
+    .check-item:has(input:checked) {
+      background: #e7f3ef;
+      border-color: var(--teal);
+    }
+
+    .result-panel {
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    .result-panel.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    button:focus-visible, input:focus-visible {
+      outline: 3px solid var(--mustard);
+      outline-offset: 3px;
+    }
+
+    .stagger { animation: lift-in .6s both; }
+    .stagger-2 { animation: lift-in .6s .12s both; }
+    .stagger-3 { animation: lift-in .6s .22s both; }
+    @keyframes lift-in {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 640px) {
+      .paper-card { box-shadow: 3px 3px 0 var(--ink); }
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/8de366929c5f3b48.data_sdk.js" type="text/javascript" integrity="sha512-TyQ8k8cZj66xe/aENmn6RyZpdOFZXbAo5+KBG3PeFM+Q4qMTHU8xAqmq4ADClNfPrstgQYV6OzZHwLTnElzB2g=="></script>
+  <script src="/_sdk/94916171342f3214.editing_sdk.js" type="text/javascript" integrity="sha512-iD6yxTksfey/7N3Df0f52UtQsuvEgQYXQKioLwfyua/wCe7br8wUuc/pDNnGdXhJ/6CJKJ9sPcWHBNlAjOMhEQ=="></script>
+  <script src="/_sdk/765e1fea0cec97ce.resizing_sdk.js" type="text/javascript" integrity="sha512-IRTJnqww0+HQ5V/LlWEQrlD5SrYHaVvaeVoNe8HYQXoaguzUGheSd9+n9s6WOgaTcEH0g37DuINHZ9aqfzWjlw=="></script>
+ </head>
+ <body data-template-id="__page-root">
+  <div class="page-shell">
+   <header data-template-id="header-banner" class="canva-banner border-b-2 border-[#17324d] bg-[#17324d] text-white">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+     <p data-template-id="header-kicker" class="canva-text m-0 text-sm font-bold uppercase tracking-[0.17em]">S3 PSE · Scotland</p>
+     <div class="flex items-center gap-2 text-[#f1bb3f]" aria-hidden="true"><i data-lucide="brain-circuit" class="h-6 w-6"></i> <i data-lucide="sparkles" class="h-5 w-5"></i>
+     </div>
+    </div>
+   </header>
+   <main class="mx-auto w-full max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
+    <section class="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
+     <div class="stagger">
+      <p data-template-id="hero-label" class="canva-tag mb-4 inline-block border-2 border-[#17324d] bg-[#f1bb3f] px-3 py-1 text-sm font-bold uppercase tracking-wider">Your revision, your way</p>
+      <h1 data-template-id="hero-title" class="canva-text display-font m-0 max-w-3xl text-5xl font-bold leading-[1.02] sm:text-6xl">Study skills that actually stick.</h1>
+      <p data-template-id="hero-intro" class="canva-text mt-6 max-w-2xl text-lg leading-relaxed">There is no single “perfect” way to revise. The aim is to find a few techniques that help you remember, understand and feel more confident.</p>
+     </div>
+     <aside data-template-id="hero-note" class="canva-panel stagger-2 paper-card bg-[#fffdf8] p-5 sm:p-6">
+      <div class="mb-3 flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#e85d4a] text-white" aria-hidden="true"><i data-lucide="lightbulb" class="h-5 w-5"></i></span>
+       <h2 data-template-id="hero-note-title" class="canva-text display-font m-0 text-2xl font-bold">A useful rule</h2>
+      </div>
+      <p data-template-id="hero-note-text" class="canva-text m-0 leading-relaxed">Revision works best when you do something with the information, not just look at it again.</p>
+     </aside>
+    </section>
+    <section class="stagger-2 mt-14" aria-labelledby="smarter-heading">
+     <div class="mb-5 flex items-end justify-between gap-5">
+      <div>
+       <p data-template-id="smarter-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#2c837b]">The foundations</p>
+       <h2 id="smarter-heading" data-template-id="smarter-title" class="canva-text display-font m-0 text-3xl font-bold sm:text-4xl"><span data-template-id="smarter-title-text" class="canva-text">Study smarter, not simply longer.</span></h2>
+      </div>
+     </div>
+     <div class="grid gap-4 md:grid-cols-3">
+      <article data-template-id="habit-card-one" class="canva-card paper-card bg-[#fffdf8] p-6"><i data-lucide="calendar-clock" class="mb-5 h-8 w-8 text-[#e85d4a]" aria-hidden="true"></i>
+       <h3 data-template-id="habit-one-title" class="canva-text display-font m-0 text-2xl font-bold">Plan small</h3>
+       <p data-template-id="habit-one-text" class="canva-text mb-0 mt-3 leading-relaxed">Choose one clear task: for example, “test myself on five French words” rather than “revise French”.</p>
+      </article>
+      <article data-template-id="habit-card-two" class="canva-card paper-card bg-[#fffdf8] p-6"><i data-lucide="timer-reset" class="mb-5 h-8 w-8 text-[#2c837b]" aria-hidden="true"></i>
+       <h3 data-template-id="habit-two-title" class="canva-text display-font m-0 text-2xl font-bold">Take breaks</h3>
+       <p data-template-id="habit-two-text" class="canva-text mb-0 mt-3 leading-relaxed">Try 25 minutes of focus, then 5 minutes away from the desk. Your brain needs pause time too.</p>
+      </article>
+      <article data-template-id="habit-card-three" class="canva-card paper-card bg-[#fffdf8] p-6"><i data-lucide="moon-star" class="mb-5 h-8 w-8 text-[#17324d]" aria-hidden="true"></i>
+       <h3 data-template-id="habit-three-title" class="canva-text display-font m-0 text-2xl font-bold">Sleep helps learning</h3>
+       <p data-template-id="habit-three-text" class="canva-text mb-0 mt-3 leading-relaxed">A good night’s sleep helps your brain organise and retain the things you practised.</p>
+      </article>
+     </div>
+    </section>
+    <section data-template-id="matcher-section" class="canva-section mt-16 border-y-2 border-[#17324d] bg-[#cfe8e2] py-10 sm:py-14" aria-labelledby="matcher-heading">
+     <div class="mx-auto max-w-6xl px-5 sm:px-8">
+      <div class="grid gap-9 lg:grid-cols-[.85fr_1.15fr]">
+       <div>
+        <p data-template-id="matcher-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#2c837b]">Interactive activity</p>
+        <h2 id="matcher-heading" data-template-id="matcher-title" class="canva-text display-font m-0 text-4xl font-bold leading-tight">Which revision tool might suit you?</h2>
+        <p data-template-id="matcher-intro" class="canva-text mt-4 max-w-md leading-relaxed">Tick the statements that feel most like you. This is a starting point, not a label — experiment and keep what helps.</p>
+       </div>
+       <div class="paper-card bg-[#fffdf8] p-5 sm:p-7">
+        <fieldset><legend data-template-id="matcher-legend" class="canva-text mb-4 font-bold">When I am revising, I usually prefer to…</legend>
+         <div class="grid gap-3 sm:grid-cols-2"><label class="choice-label flex items-start gap-3 border-2 border-[#d8cdbd] p-3"> <input id="prefer-words" type="checkbox" class="mt-1 h-4 w-4 accent-[#e85d4a]"> <span data-template-id="preference-words" class="canva-text leading-snug">use words, questions and short notes</span> </label> <label class="choice-label flex items-start gap-3 border-2 border-[#d8cdbd] p-3"> <input id="prefer-visual" type="checkbox" class="mt-1 h-4 w-4 accent-[#e85d4a]"> <span data-template-id="preference-visual" class="canva-text leading-snug">see connections using colour, diagrams or layouts</span> </label> <label class="choice-label flex items-start gap-3 border-2 border-[#d8cdbd] p-3"> <input id="prefer-speaking" type="checkbox" class="mt-1 h-4 w-4 accent-[#e85d4a]"> <span data-template-id="preference-speaking" class="canva-text leading-snug">explain ideas out loud to someone else</span> </label> <label class="choice-label flex items-start gap-3 border-2 border-[#d8cdbd] p-3"> <input id="prefer-routine" type="checkbox" class="mt-1 h-4 w-4 accent-[#e85d4a]"> <span data-template-id="preference-routine" class="canva-text leading-snug">revisit learning little and often</span> </label>
+         </div>
+        </fieldset><button id="match-button" type="button" data-template-id="match-button" class="canva-button mt-6 inline-flex items-center gap-2 border-2 border-[#17324d] bg-[#e85d4a] px-5 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:shadow-[3px_3px_0_#17324d]"><span data-template-id="match-button-text" class="canva-text">Find my starting point</span> <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+        <div id="match-result" class="result-panel mt-6 hidden border-l-4 border-[#2c837b] bg-[#e7f3ef] p-5" aria-live="polite">
+         <p id="match-result-label" class="m-0 text-sm font-bold uppercase tracking-wider text-[#2c837b]"></p>
+         <h3 id="match-result-title" class="display-font mt-1 text-2xl font-bold"></h3>
+         <p id="match-result-text" class="mb-0 leading-relaxed"></p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="mt-16" aria-labelledby="methods-heading">
+     <p data-template-id="methods-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#e85d4a]">Try these techniques</p>
+     <h2 id="methods-heading" data-template-id="methods-title" class="canva-text display-font m-0 text-4xl font-bold">Methods worth testing</h2>
+     <div class="mt-7 grid gap-5 lg:grid-cols-3">
+      <article data-template-id="method-card-recall" class="canva-card paper-card bg-[#f9dda0] p-6">
+       <div class="flex items-center justify-between"><span class="text-sm font-bold uppercase tracking-wider">01</span> <i data-lucide="brain" class="h-8 w-8" aria-hidden="true"></i>
+       </div>
+       <h3 data-template-id="method-recall-title" class="canva-text display-font mt-10 text-3xl font-bold">Active recall</h3>
+       <p data-template-id="method-recall-text" class="canva-text leading-relaxed">Close your notes and make yourself retrieve the answer. Use flashcards, a blank-page brain dump, or mini quizzes.</p>
+       <p data-template-id="method-recall-prompt" class="canva-text mt-5 border-t-2 border-[#17324d] pt-4 text-sm font-bold">TRY IT: Write five questions before you open your notes.</p>
+      </article>
+      <article data-template-id="method-card-spacing" class="canva-card paper-card bg-[#cfe8e2] p-6">
+       <div class="flex items-center justify-between"><span class="text-sm font-bold uppercase tracking-wider">02</span> <i data-lucide="repeat-2" class="h-8 w-8" aria-hidden="true"></i>
+       </div>
+       <h3 data-template-id="method-spacing-title" class="canva-text display-font mt-10 text-3xl font-bold">Spaced practice</h3>
+       <p data-template-id="method-spacing-text" class="canva-text leading-relaxed">Return to a topic more than once, leaving a gap between sessions. It strengthens memory more than one huge cram.</p>
+       <p data-template-id="method-spacing-prompt" class="canva-text mt-5 border-t-2 border-[#17324d] pt-4 text-sm font-bold">TRY IT: Revisit today’s learning for ten minutes in two days.</p>
+      </article>
+      <article data-template-id="method-card-elaboration" class="canva-card paper-card bg-[#f4c8be] p-6">
+       <div class="flex items-center justify-between"><span class="text-sm font-bold uppercase tracking-wider">03</span> <i data-lucide="messages-square" class="h-8 w-8" aria-hidden="true"></i>
+       </div>
+       <h3 data-template-id="method-elaboration-title" class="canva-text display-font mt-10 text-3xl font-bold">Explain it</h3>
+       <p data-template-id="method-elaboration-text" class="canva-text leading-relaxed">Ask “why?” and link the idea to something you already know. Teach it aloud as if you are helping a younger pupil.</p>
+       <p data-template-id="method-elaboration-prompt" class="canva-text mt-5 border-t-2 border-[#17324d] pt-4 text-sm font-bold">TRY IT: Explain a topic in 60 seconds without reading.</p>
+      </article>
+     </div>
+    </section>
+    <section data-template-id="methods-check-section" class="canva-section mt-16 border-y-2 border-[#17324d] bg-[#f9dda0] px-5 py-11 sm:px-8 sm:py-14" aria-labelledby="methods-check-heading">
+     <div class="mx-auto max-w-5xl">
+      <p data-template-id="methods-check-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#e85d4a]">Understanding check</p>
+      <h2 id="methods-check-heading" data-template-id="methods-check-title" class="canva-text display-font m-0 text-4xl font-bold">Which method fits the description?</h2>
+      <p data-template-id="methods-check-intro" class="canva-text mt-3 max-w-2xl leading-relaxed">Match each revision method to the best description. Choose one answer for every card, then check your thinking.</p>
+      <form id="methods-check-form" class="mt-8 grid gap-4 md:grid-cols-2">
+       <fieldset data-template-id="methods-check-card-one" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-one" class="canva-text font-bold">1. A branching picture that connects ideas</legend><label class="mt-3 block"><span class="sr-only">Answer for mind maps</span><select data-method-answer="mind maps" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-two" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-two" class="canva-text font-bold">2. Short prompts that unlock a longer answer</legend><label class="mt-3 block"><span class="sr-only">Answer for trigger words</span><select data-method-answer="trigger words" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-three" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-three" class="canva-text font-bold">3. Explain the topic aloud as if helping another person</legend><label class="mt-3 block"><span class="sr-only">Answer for teaching someone</span><select data-method-answer="teaching someone" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-four" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-four" class="canva-text font-bold">4. Focus for 25 minutes, then take a short break</legend><label class="mt-3 block"><span class="sr-only">Answer for Pomodoro method</span><select data-method-answer="pomodoro method" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-five" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-five" class="canva-text font-bold">5. Link facts to a familiar route or story</legend><label class="mt-3 block"><span class="sr-only">Answer for memory journey</span><select data-method-answer="memory journey" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-six" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5"><legend data-template-id="methods-check-six" class="canva-text font-bold">6. Practise with realistic exam-style questions</legend><label class="mt-3 block"><span class="sr-only">Answer for past papers</span><select data-method-answer="past papers" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset>
+       <fieldset data-template-id="methods-check-card-seven" class="canva-card border-2 border-[#17324d] bg-[#fffdf8] p-5 md:col-span-2"><legend data-template-id="methods-check-seven" class="canva-text font-bold">7. Question on one side, answer on the other</legend><label class="mt-3 block"><span class="sr-only">Answer for flash cards</span><select data-method-answer="flash cards" class="method-answer w-full border-2 border-[#17324d] bg-white p-3"><option value="">Choose a method</option><option>Mind maps</option><option>Trigger words</option><option>Teaching someone</option><option>Pomodoro method</option><option>Memory journey</option><option>Past papers</option><option>Flash cards</option></select></label>
+       </fieldset><button data-template-id="methods-check-button" type="submit" class="canva-button inline-flex items-center justify-center gap-2 border-2 border-[#17324d] bg-[#e85d4a] px-5 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:shadow-[3px_3px_0_#17324d] md:col-span-2"><span data-template-id="methods-check-button-text" class="canva-text">Check my matches</span> <i data-lucide="check" class="h-5 w-5" aria-hidden="true"></i></button>
+      </form>
+      <div id="methods-check-result" class="mt-6 hidden border-2 border-[#17324d] bg-[#fffdf8] p-5" role="status" aria-live="polite">
+       <p id="methods-check-score" class="display-font m-0 text-2xl font-bold"></p>
+       <p id="methods-check-feedback" class="mb-0 mt-2 leading-relaxed"></p>
+      </div>
+     </div>
+    </section>
+    <section data-template-id="quiz-section" class="canva-section mt-16 bg-[#17324d] px-5 py-11 text-white sm:px-8 sm:py-14" aria-labelledby="quiz-heading">
+     <div class="mx-auto max-w-4xl">
+      <p data-template-id="quiz-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#f1bb3f]">Knowledge check</p>
+      <h2 id="quiz-heading" data-template-id="quiz-title" class="canva-text display-font m-0 text-4xl font-bold">Myth or method?</h2>
+      <p data-template-id="quiz-intro" class="canva-text mt-3 max-w-2xl leading-relaxed text-[#e6edf2]">Choose the best answer for each statement. It is fine to get things wrong — that is how we find the next thing to practise.</p>
+      <form id="quiz-form" class="mt-8 space-y-7">
+       <fieldset><legend data-template-id="quiz-question-one" class="canva-text font-bold">1. Which approach is most likely to help information stay in your memory?</legend>
+        <div class="mt-3 grid gap-2 sm:grid-cols-3"><label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q1" value="a" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q1-a" class="canva-text">Reading the same page repeatedly</span> </label> <label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q1" value="b" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q1-b" class="canva-text">Testing yourself from memory</span> </label> <label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q1" value="c" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q1-c" class="canva-text">Highlighting every sentence</span> </label>
+        </div>
+       </fieldset>
+       <fieldset><legend data-template-id="quiz-question-two" class="canva-text font-bold">2. When is it best to revisit a topic?</legend>
+        <div class="mt-3 grid gap-2 sm:grid-cols-3"><label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q2" value="a" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q2-a" class="canva-text">Only the night before a test</span> </label> <label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q2" value="b" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q2-b" class="canva-text">In short sessions over several days</span> </label> <label class="choice-label rounded border-2 border-[#71859a] bg-[#24435f] p-3 text-sm"> <input type="radio" name="q2" value="c" class="mr-2 accent-[#f1bb3f]"><span data-template-id="quiz-q2-c" class="canva-text">Never, once you have made notes</span> </label>
+        </div>
+       </fieldset><button data-template-id="quiz-button" type="submit" class="canva-button inline-flex items-center gap-2 border-2 border-[#f1bb3f] bg-[#f1bb3f] px-5 py-3 font-bold text-[#17324d] transition hover:bg-white"><span data-template-id="quiz-button-text" class="canva-text">Check my answers</span> <i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i></button>
+      </form>
+      <div id="quiz-result" class="mt-6 hidden border-2 border-[#f1bb3f] bg-[#24435f] p-5" role="status" aria-live="polite">
+       <p id="quiz-score" class="display-font m-0 text-2xl font-bold"></p>
+       <p id="quiz-feedback" class="mb-0 mt-2 text-[#e6edf2]"></p>
+      </div>
+     </div>
+    </section>
+    <section data-template-id="timetable-section" class="canva-section mt-16 border-y-2 border-[#17324d] bg-[#f4c8be] px-5 py-11 sm:px-8 sm:py-14" aria-labelledby="timetable-heading">
+     <div class="mx-auto max-w-6xl">
+      <p data-template-id="timetable-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#e85d4a]">Make it manageable</p>
+      <h2 id="timetable-heading" data-template-id="timetable-title" class="canva-text display-font m-0 text-4xl font-bold">Build a revision timetable.</h2>
+      <p data-template-id="timetable-intro" class="canva-text mt-3 max-w-2xl leading-relaxed">A useful timetable balances subjects, active techniques and proper breaks. Here is one example — then make your own by dragging activities into the blank week.</p>
+      <div class="mt-8 grid gap-7">
+       <article data-template-id="timetable-example-card" class="canva-card paper-card bg-[#fffdf8] p-5 sm:p-7">
+        <h3 data-template-id="timetable-example-title" class="canva-text display-font m-0 text-2xl font-bold">Example: one week</h3>
+        <p data-template-id="timetable-example-text" class="canva-text mt-2 leading-relaxed">Short, specific sessions leave room for school, rest and life outside revision.</p>
+        <div class="mt-5 overflow-hidden border-2 border-[#17324d]">
+         <div class="grid grid-cols-[5.5rem_1fr] border-b-2 border-[#17324d] bg-[#f1bb3f] text-sm font-bold">
+          <span data-template-id="timetable-example-day-heading" class="canva-text border-r-2 border-[#17324d] p-2">Day</span><span data-template-id="timetable-example-plan-heading" class="canva-text p-2">Plan</span>
+         </div>
+         <div class="grid grid-cols-[5.5rem_1fr] border-b border-[#d8cdbd]">
+          <span data-template-id="example-monday" class="canva-text border-r border-[#d8cdbd] p-2 font-bold">Mon</span><span data-template-id="example-monday-plan" class="canva-text p-2">Biology: flash cards · 25 min</span>
+         </div>
+         <div class="grid grid-cols-[5.5rem_1fr] border-b border-[#d8cdbd]">
+          <span data-template-id="example-tuesday" class="canva-text border-r border-[#d8cdbd] p-2 font-bold">Tue</span><span data-template-id="example-tuesday-plan" class="canva-text p-2">Maths: past-paper questions · 25 min</span>
+         </div>
+         <div class="grid grid-cols-[5.5rem_1fr] border-b border-[#d8cdbd]">
+          <span data-template-id="example-wednesday" class="canva-text border-r border-[#d8cdbd] p-2 font-bold">Wed</span><span data-template-id="example-wednesday-plan" class="canva-text p-2">Break or light review · 15 min</span>
+         </div>
+         <div class="grid grid-cols-[5.5rem_1fr] border-b border-[#d8cdbd]">
+          <span data-template-id="example-thursday" class="canva-text border-r border-[#d8cdbd] p-2 font-bold">Thu</span><span data-template-id="example-thursday-plan" class="canva-text p-2">English: explain a theme aloud · 20 min</span>
+         </div>
+         <div class="grid grid-cols-[5.5rem_1fr]">
+          <span data-template-id="example-friday" class="canva-text border-r border-[#d8cdbd] p-2 font-bold">Fri</span><span data-template-id="example-friday-plan" class="canva-text p-2">Revisit Biology cards · 15 min</span>
+         </div>
+        </div>
+       </article>
+       <div data-template-id="timetable-builder-card" class="canva-panel paper-card bg-[#fffdf8] p-5 sm:p-8 lg:p-10">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+         <div>
+          <h3 data-template-id="timetable-builder-title" class="canva-text display-font m-0 text-2xl font-bold">Try your own week</h3>
+          <p data-template-id="timetable-builder-help" class="canva-text mt-2 leading-relaxed">Drag an activity onto a day. You can move it again or clear the slot.</p>
+         </div><button id="clear-timetable" data-template-id="clear-timetable-button" type="button" class="canva-button border-2 border-[#17324d] px-3 py-2 text-sm font-bold transition hover:bg-[#f1bb3f]">Clear week</button>
+        </div>
+        <div id="activity-bank" class="mt-5 flex flex-wrap gap-2" aria-label="Subjects and techniques to drag"><span class="w-full text-sm font-bold uppercase tracking-wider">Subjects</span><button draggable="true" data-kind="subject" data-activity="Maths" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Maths</button><button draggable="true" data-kind="subject" data-activity="English" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">English</button><button draggable="true" data-kind="subject" data-activity="Physics" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Physics</button><button draggable="true" data-kind="subject" data-activity="French" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">French</button><button draggable="true" data-kind="subject" data-activity="Comp Sci" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Comp Sci</button><button draggable="true" data-kind="subject" data-activity="Art" class="activity-chip border-2 border-[#f9dda0] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Art</button><button draggable="true" data-kind="subject" data-activity="Music" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Music</button><button draggable="true" data-kind="subject" data-activity="PE" class="activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">PE</button><span class="w-full text-sm font-bold uppercase tracking-wider">Techniques</span><button draggable="true" data-activity="Flash cards" data-template-id="activity-flashcards" class="canva-button activity-chip border-2 border-[#17324d] bg-[#f9dda0] px-3 py-2 text-sm font-bold">Flash cards</button> <button draggable="true" data-activity="Past-paper questions" data-template-id="activity-past-papers" class="canva-button activity-chip border-2 border-[#17324d] bg-[#cfe8e2] px-3 py-2 text-sm font-bold">Past-paper questions</button> <button draggable="true" data-activity="Teach it aloud" data-template-id="activity-teach" class="canva-button activity-chip border-2 border-[#17324d] bg-[#f4c8be] px-3 py-2 text-sm font-bold">Teach it aloud</button> <button draggable="true" data-activity="Mind map" data-template-id="activity-mindmap" class="canva-button activity-chip border-2 border-[#17324d] bg-[#f1bb3f] px-3 py-2 text-sm font-bold">Mind map</button> <button draggable="true" data-activity="Take a break" data-template-id="activity-break" class="canva-button activity-chip border-2 border-[#17324d] bg-white px-3 py-2 text-sm font-bold">Take a break</button>
+        </div>
+        <div id="week-slots" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+         <div data-day="Monday" class="day-slot min-h-80 border-2 border-dashed border-[#17324d] bg-[#fffdf8] p-3">
+          <span data-template-id="slot-monday" class="canva-text text-base font-bold">Monday</span>
+          <div class="drop-content mt-3 grid gap-2 text-sm" aria-live="polite">
+           <span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span>
+          </div>
+         </div>
+         <div data-day="Tuesday" class="day-slot min-h-80 border-2 border-dashed border-[#17324d] bg-[#fffdf8] p-3">
+          <span data-template-id="slot-tuesday" class="canva-text text-base font-bold">Tuesday</span>
+          <div class="drop-content mt-3 grid gap-2 text-sm" aria-live="polite">
+           <span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span>
+          </div>
+         </div>
+         <div data-day="Wednesday" class="day-slot min-h-80 border-2 border-dashed border-[#17324d] bg-[#fffdf8] p-3">
+          <span data-template-id="slot-wednesday" class="canva-text text-base font-bold">Wednesday</span>
+          <div class="drop-content mt-3 grid gap-2 text-sm" aria-live="polite">
+           <span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span>
+          </div>
+         </div>
+         <div data-day="Thursday" class="day-slot min-h-80 border-2 border-dashed border-[#17324d] bg-[#fffdf8] p-3">
+          <span data-template-id="slot-thursday" class="canva-text text-base font-bold">Thursday</span>
+          <div class="drop-content mt-3 grid gap-2 text-sm" aria-live="polite">
+           <span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span>
+          </div>
+         </div>
+         <div data-day="Friday" class="day-slot min-h-80 border-2 border-dashed border-[#17324d] bg-[#fffdf8] p-3">
+          <span data-template-id="slot-friday" class="canva-text text-base font-bold">Friday</span>
+          <div class="drop-content mt-3 grid gap-2 text-sm" aria-live="polite">
+           <span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span><span class="drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]">Subject / technique</span>
+          </div>
+         </div>
+        </div>
+        <p id="timetable-message" class="mt-4 mb-0 font-semibold text-[#2c837b]" aria-live="polite"></p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="mt-16 pb-8" aria-labelledby="plan-heading">
+     <div class="grid gap-7 lg:grid-cols-[.8fr_1.2fr]">
+      <div>
+       <p data-template-id="plan-eyebrow" class="canva-text mb-2 text-sm font-bold uppercase tracking-[0.14em] text-[#2c837b]">Put it into practice</p>
+       <h2 id="plan-heading" data-template-id="plan-title" class="canva-text display-font m-0 text-4xl font-bold">Build a revision session.</h2>
+       <p data-template-id="plan-text" class="canva-text mt-4 max-w-md leading-relaxed">A good session does not need to be long. Tick each step as you prepare your next piece of revision.</p>
+      </div>
+      <div data-template-id="plan-card" class="canva-panel paper-card bg-[#fffdf8] p-5 sm:p-7">
+       <div class="mb-5 flex items-center justify-between gap-4">
+        <p data-template-id="plan-progress-label" class="canva-text m-0 font-bold">Your session checklist</p><span id="plan-progress" class="rounded-full bg-[#17324d] px-3 py-1 text-sm font-bold text-white" aria-live="polite">0 / 4</span>
+       </div>
+       <div class="space-y-3"><label class="check-item flex cursor-pointer items-center gap-3 border-2 border-[#d8cdbd] p-3"> <input type="checkbox" class="session-step h-4 w-4 accent-[#2c837b]"> <span data-template-id="plan-step-one" class="canva-text">Choose one topic and one small goal</span> </label> <label class="check-item flex cursor-pointer items-center gap-3 border-2 border-[#d8cdbd] p-3"> <input type="checkbox" class="session-step h-4 w-4 accent-[#2c837b]"> <span data-template-id="plan-step-two" class="canva-text">Pick an active technique, such as flashcards or self-quizzing</span> </label> <label class="check-item flex cursor-pointer items-center gap-3 border-2 border-[#d8cdbd] p-3"> <input type="checkbox" class="session-step h-4 w-4 accent-[#2c837b]"> <span data-template-id="plan-step-three" class="canva-text">Set a realistic focus time and a break</span> </label> <label class="check-item flex cursor-pointer items-center gap-3 border-2 border-[#d8cdbd] p-3"> <input type="checkbox" class="session-step h-4 w-4 accent-[#2c837b]"> <span data-template-id="plan-step-four" class="canva-text">Write down when you will revisit the topic</span> </label>
+       </div>
+       <p id="plan-message" class="mt-5 mb-0 font-semibold text-[#2c837b]" aria-live="polite"></p>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer data-template-id="footer-section" class="canva-footer border-t-2 border-[#17324d] bg-[#f1bb3f]">
+    <div class="mx-auto flex max-w-6xl items-center gap-3 px-5 py-5 sm:px-8"><i data-lucide="graduation-cap" class="h-6 w-6" aria-hidden="true"></i>
+     <p data-template-id="footer-text" class="canva-text m-0 font-semibold">Small steps, regular practice, growing confidence.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      lucide.createIcons();
+
+      const matchButton = document.getElementById("match-button");
+      const matchResult = document.getElementById("match-result");
+      const matchLabel = document.getElementById("match-result-label");
+      const matchTitle = document.getElementById("match-result-title");
+      const matchText = document.getElementById("match-result-text");
+
+      matchButton.addEventListener("click", function () {
+        const words = document.getElementById("prefer-words").checked;
+        const visual = document.getElementById("prefer-visual").checked;
+        const speaking = document.getElementById("prefer-speaking").checked;
+        const routine = document.getElementById("prefer-routine").checked;
+
+        let label = "A useful starting point";
+        let title = "Mix active recall with short sessions";
+        let text = "Try making a few questions or flashcards, testing yourself, then returning to them after a gap. Notice which parts feel challenging — that is where learning happens.";
+
+        if (visual && !words && !speaking) {
+          label = "Your starting point";
+          title = "Visual organisation";
+          text = "Try a mind map, timeline, labelled diagram or one-page summary. Keep it active: cover sections and redraw them from memory rather than only making them look neat.";
+        } else if (speaking && !visual) {
+          label = "Your starting point";
+          title = "Teach it out loud";
+          text = "Explain a topic to a friend, family member or even an empty chair. If you get stuck, identify the gap, check your notes, then explain it again in simpler words.";
+        } else if (routine || (words && routine)) {
+          label = "Your starting point";
+          title = "Spaced flashcards";
+          text = "Make short question-and-answer cards. Test yourself for a few minutes today, then again in two days and again next week. Sort cards into “secure” and “still practising”.";
+        } else if (words) {
+          label = "Your starting point";
+          title = "Self-quizzing";
+          text = "Turn headings into questions. Close the book, answer from memory, then check and improve your response. Past-paper style questions can be especially useful.";
+        }
+
+        matchLabel.textContent = label;
+        matchTitle.textContent = title;
+        matchText.textContent = text;
+        matchResult.classList.remove("hidden");
+        requestAnimationFrame(function () {
+          matchResult.classList.add("is-visible");
+        });
+      });
+
+      document.getElementById("methods-check-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const answers = Array.from(document.querySelectorAll(".method-answer"));
+        const result = document.getElementById("methods-check-result");
+        const score = document.getElementById("methods-check-score");
+        const feedback = document.getElementById("methods-check-feedback");
+        const complete = answers.every(function (answer) { return answer.value; });
+        if (!complete) {
+          score.textContent = "Choose a method for every description first.";
+          feedback.textContent = "Use the clues in each card, then check your matches when you are ready.";
+        } else {
+          const total = answers.filter(function (answer) { return answer.value.toLowerCase() === answer.dataset.methodAnswer; }).length;
+          score.textContent = total + " / 7 correct";
+          feedback.textContent = total === 7 ? "Excellent matching. Try one of these methods today and notice which helps you retrieve ideas most clearly." : "Good attempt. Revisit the descriptions, then try again — matching a method to its purpose is part of learning how to revise.";
+        }
+        result.classList.remove("hidden");
+      });
+
+      document.getElementById("quiz-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const q1 = document.querySelector('input[name="q1"]:checked');
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        const quizResult = document.getElementById("quiz-result");
+        const score = document.getElementById("quiz-score");
+        const feedback = document.getElementById("quiz-feedback");
+
+        if (!q1 || !q2) {
+          score.textContent = "Choose an answer for both questions first.";
+          feedback.textContent = "Take your best guess — the feedback will help you check your thinking.";
+        } else {
+          const total = (q1.value === "b" ? 1 : 0) + (q2.value === "b" ? 1 : 0);
+          score.textContent = total + " / 2 correct";
+          if (total === 2) {
+            feedback.textContent = "Great thinking. Testing yourself and returning to learning over time are two strong, evidence-informed study habits.";
+          } else if (total === 1) {
+            feedback.textContent = "You are on the right track. Active recall means bringing information to mind without looking, and spaced practice means revisiting it over several days.";
+          } else {
+            feedback.textContent = "A helpful next step: avoid relying only on rereading or last-minute cramming. Test yourself and revisit material in short sessions over time.";
+          }
+        }
+
+        quizResult.classList.remove("hidden");
+      });
+
+      const activityChips = document.querySelectorAll(".activity-chip");
+      const daySlots = document.querySelectorAll(".day-slot");
+      const timetableMessage = document.getElementById("timetable-message");
+      activityChips.forEach(function (chip) {
+        chip.addEventListener("dragstart", function (event) {
+          event.dataTransfer.setData("text/plain", JSON.stringify({ activity: chip.dataset.activity, kind: chip.dataset.kind || "technique" }));
+        });
+      });
+      daySlots.forEach(function (slot) {
+        slot.addEventListener("dragover", function (event) { event.preventDefault(); slot.classList.add("bg-[#e7f3ef]"); });
+        slot.addEventListener("dragleave", function () { slot.classList.remove("bg-[#e7f3ef]"); });
+        slot.addEventListener("drop", function (event) {
+          event.preventDefault();
+          slot.classList.remove("bg-[#e7f3ef]");
+          const raw = event.dataTransfer.getData("text/plain");
+          if (!raw) return;
+          const plan = JSON.parse(raw);
+          const content = slot.querySelector(".drop-content");
+          const items = content.dataset.items ? JSON.parse(content.dataset.items) : [];
+          if (items.length >= 4) items.shift();
+          items.push(plan);
+          content.dataset.items = JSON.stringify(items);
+          content.innerHTML = items.map(function (item) { return "<span class=\"drop-space border-l-4 border-[#e85d4a] bg-[#e7f3ef] p-2 font-semibold\">" + item.kind + ": " + item.activity + "</span>"; }).join("");
+          timetableMessage.textContent = plan.activity + " added to " + slot.dataset.day + ". Add up to two subjects and techniques per day.";
+        });
+      });
+      document.getElementById("clear-timetable").addEventListener("click", function () {
+        daySlots.forEach(function (slot) {
+          const content = slot.querySelector(".drop-content");
+          content.innerHTML = "<span class=\"drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]\">Subject / technique</span><span class=\"drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]\">Subject / technique</span><span class=\"drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]\">Subject / technique</span><span class=\"drop-space border border-dashed border-[#d8cdbd] p-2 text-[#71859a]\">Subject / technique</span>";
+          delete content.dataset.items;
+          content.className = "drop-content mt-3 grid gap-2 text-sm";
+        });
+        timetableMessage.textContent = "Your blank week is ready to plan.";
+      });
+
+      const steps = document.querySelectorAll(".session-step");
+      const progress = document.getElementById("plan-progress");
+      const message = document.getElementById("plan-message");
+
+      steps.forEach(function (step) {
+        step.addEventListener("change", function () {
+          const done = document.querySelectorAll(".session-step:checked").length;
+          progress.textContent = done + " / 4";
+
+          if (done === 4) {
+            message.textContent = "Ready to begin — you have a focused, realistic plan.";
+          } else if (done > 0) {
+            message.textContent = "Good start. Keep building your plan one step at a time.";
+          } else {
+            message.textContent = "";
+          }
+        });
+      });
+    });
+  </script>
+ </body>
+</html>
